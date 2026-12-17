@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BEYOND BELIEFS</title>
+<meta name="claude:search" content="BEYOND BELIEFS is a social awareness website about questioning harmful superstitions, discrimination and dowry. Visitors play a myth-versus-fact game, take a knowledge quiz, read short explainers, and sign a personal pledge. Purple, blue and pink design, with English, Telugu and Hindi menus. Similar to an educational campaign site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Noto+Sans:wght@400;600&family=Noto+Sans+Telugu:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap">
+<style>
+:root{--bg:#faf8ff;--card:#fff;--ink:#1f1a3d;--mute:#5d5880;--line:#e3dcf7;--v:#5b3fd0;--b:#2f6df6;--p:#f7b6d2;--ok:#1b7f5a;--no:#b3365b;--g:linear-gradient(120deg,#5b3fd0,#2f6df6 60%,#e46fa6);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14112b;--card:#1e1a42;--ink:#efeaff;--mute:#b4add6;--line:#3a3470;--v:#a995ff;--b:#7aa2ff;--p:#e46fa6;--ok:#5fd3a2;--no:#ff8fb1;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14112b;--card:#1e1a42;--ink:#efeaff;--mute:#b4add6;--line:#3a3470;--v:#a995ff;--b:#7aa2ff;--p:#e46fa6;--ok:#5fd3a2;--no:#ff8fb1;color-scheme:dark}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Noto Sans","Noto Sans Telugu","Noto Sans Devanagari",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Noto Sans Telugu","Noto Sans Devanagari",sans-serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,6vw,4.2rem)}h2{font-size:clamp(1.6rem,3.5vw,2.4rem)}h3{font-size:1.2rem}
+a{color:var(--v)}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:700 1.1rem "Bricolage Grotesque",sans-serif;text-decoration:none;color:var(--ink);letter-spacing:.02em}
+.brand svg{width:38px;height:38px}
+nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+nav a,nav .dd>button{padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--ink);font:inherit;font-size:.95rem;background:none;border:0;cursor:pointer}
+nav a:hover,nav .dd>button:hover,nav a.on{background:var(--line)}
+.dd{position:relative}
+.dd .menu{display:none;position:absolute;top:100%;left:0;min-width:210px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;flex-direction:column}
+.dd:hover .menu,.dd:focus-within .menu{display:flex}
+select{font:inherit;font-size:.9rem;padding:7px 8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:var(--ink);font:inherit}
+@media(max-width:860px){.burger{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--card);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:10px 20px 16px;margin:0}nav.open{display:flex}.dd .menu{display:flex;position:static;border:0;padding:0 0 0 14px}}
+.view{display:none;padding:48px 0 64px}.view.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.view.on{animation:none}*{transition:none!important}}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;padding:24px 0}
+.hero h1{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{font-size:1.2rem;color:var(--mute);max-width:34em}
+.tag{font:700 1rem "Bricolage Grotesque",sans-serif;color:var(--v)}
+.ring{width:100%;max-width:340px;margin:auto}
+.ring g.spin{transform-origin:100px 100px;animation:rot 40s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.ring{max-width:220px}}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;border:2px solid var(--v);font:600 1rem inherit;font-family:inherit;text-decoration:none;cursor:pointer;color:var(--v);background:none;margin:6px 8px 6px 0}
+.btn.fill{background:var(--g);border-color:transparent;color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card.link{text-decoration:none;color:var(--ink);display:block;border-top:5px solid var(--v)}
+.card.link:nth-child(2n){border-top-color:var(--b)}.card.link:nth-child(3n){border-top-color:var(--p)}
+.card.link:hover{border-color:var(--v)}
+.quote{margin:36px 0;padding:28px;border-radius:22px;background:var(--g);color:#fff;font:500 clamp(1.2rem,2.6vw,1.7rem)/1.4 "Bricolage Grotesque","Noto Sans Telugu","Noto Sans Devanagari",sans-serif}
+.note{border-left:4px solid var(--p);padding:10px 16px;background:var(--card);border-radius:0 12px 12px 0;color:var(--mute);font-size:.95rem}
+#langnote{display:none}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+details dl{margin:12px 0 0}details dt{font-weight:600;color:var(--v);margin-top:10px}details dd{margin:2px 0 0}
+.prog{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin:10px 0 18px}.prog i{display:block;height:100%;background:var(--g);width:0;transition:width .3s}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--v)}.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}.opt.wrong{border-color:var(--no);background:color-mix(in srgb,var(--no) 14%,var(--card))}
+.why{margin-top:14px;padding:16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.stat{display:flex;justify-content:space-between;color:var(--mute);font-size:.95rem}
+label.chk{display:flex;gap:12px;align-items:flex-start;padding:10px 0}label.chk input{width:22px;height:22px;margin-top:3px;accent-color:var(--v)}
+textarea{width:100%;min-height:150px;font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+footer{background:var(--card);border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-size:.95rem}
+footer .cols{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between}
+footer a{display:block;margin:4px 0}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 200 200"><g class="spin"><circle cx="100" cy="30" r="17" fill="#5b3fd0"/><circle cx="160" cy="65" r="17" fill="#2f6df6"/><circle cx="160" cy="135" r="17" fill="#e46fa6"/><circle cx="100" cy="170" r="17" fill="#7b61e8"/><circle cx="40" cy="135" r="17" fill="#4e8cff"/><circle cx="40" cy="65" r="17" fill="#f7b6d2"/></g><circle cx="100" cy="100" r="40" fill="none" stroke="#5b3fd0" stroke-width="9" stroke-dasharray="190 62" stroke-linecap="round"/></symbol></defs></svg>
+<header><div class="wrap bar">
+<a class="brand" href="#home" aria-label="BEYOND BELIEFS home"><svg><use href="#logo"/></svg>BEYOND BELIEFS</a>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main">
+<a href="#home" data-i="nHome">Home</a>
+<div class="dd"><button type="button" data-i="nExplore" aria-haspopup="true">Explore</button><div class="menu">
+<a href="#superstitions" data-i="nSup">Superstitions</a><a href="#dignity" data-i="nDig">Human dignity</a><a href="#dowry" data-i="nDow">Say no to dowry</a></div></div>
+<a href="#myth" data-i="nMyth">Myth vs Fact</a>
+<a href="#quiz" data-i="nQuiz">Quiz</a>
+<a href="#believe" data-i="nBel">Believe in Yourself</a>
+<a href="#pledge" data-i="nJoin">Join Us</a>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option></select>
+</nav></div></header>
+<main id="main" tabindex="-1">
+<p class="wrap note" id="langnote" style="margin-top:16px"></p>
+
+<section class="view" id="home"><div class="wrap">
+<div class="hero"><div>
+<p class="tag" data-i="tag">One Humanity. Equal Dignity. One Truth.</p>
+<h1 data-i="h1">Think Beyond What Society Tells You.</h1>
+<p class="sub" data-i="sub">Question harmful beliefs. Discover truth. Respect humanity. Believe in yourself.</p>
+<a class="btn fill" href="#myth" data-i="b1">Explore &amp; Learn</a><a class="btn" href="#pledge" data-i="b2">Join the Movement</a></div>
+<svg class="ring" viewBox="0 0 200 200" role="img" aria-label="Six people of different colors in a circle around an open ring, showing unity"><use href="#logo"/></svg></div>
+<div class="grid"><div class="card"><h3 data-i="mT">Our mission</h3><p data-i="mP"></p></div><div class="card"><h3 data-i="vT">Our vision</h3><p data-i="vP"></p></div></div>
+<h2 data-i="start">Where to start</h2>
+<div class="grid">
+<a class="card link" href="#myth"><h3 data-i="nMyth">Myth vs Fact</h3><p>Judge nine statements and see what the evidence says.</p></a>
+<a class="card link" href="#superstitions"><h3 data-i="nSup">Superstitions</h3><p>Common beliefs, what research shows, and how to test a claim.</p></a>
+<a class="card link" href="#dignity"><h3 data-i="nDig">Human dignity</h3><p>Caste, gender, faith and money should never decide a person’s worth.</p></a>
+<a class="card link" href="#dowry"><h3 data-i="nDow">Say no to dowry</h3><p>Marriage is not a transaction. Know the law and the harm.</p></a></div>
+<div class="quote" data-i="quote"></div>
+</div></section>
+
+<section class="view" id="superstitions"><div class="wrap">
+<h2>Question superstitions</h2><p>Most traditions are harmless, and this page leaves them alone. These are beliefs that can hurt people: they delay medical care, blame families, or take money from the worried. Open each one.</p><div id="supList"></div></div></section>
+
+<section class="view" id="dignity"><div class="wrap">
+<h2>Human dignity and equality</h2><p>Every person is born with equal worth. In India, the Constitution says so in Article 14 (equality before law), Article 15 (no discrimination on grounds of religion, race, caste, sex or place of birth) and Article 17 (untouchability abolished).</p><div class="grid" id="digList"></div>
+<div class="quote">Dignity is not earned by birth, gender, faith or wealth. It is where every person starts.</div></div></section>
+
+<section class="view" id="dowry"><div class="wrap">
+<h2>Say no to dowry</h2>
+<div class="quote" style="margin-top:0">Marriage is a relationship built on love and respect, not a financial transaction.</div>
+<div class="grid">
+<div class="card"><h3>What it is</h3><p>Dowry is money, goods or property demanded or given as a condition of marriage. Gifts freely given are different from demands, pressure, or “expected” amounts.</p></div>
+<div class="card"><h3>Why it is harmful</h3><p>It treats a person as a price tag, teaches that daughters are a burden, and ties a marriage’s respect to money.</p></div>
+<div class="card"><h3>Impact</h3><p>Families take loans and fall into debt. Brides can face harassment, violence or abandonment when demands grow. Sons and grooms are reduced to a bargain too.</p></div>
+<div class="card"><h3>The law in India</h3><p>The Dowry Prohibition Act, 1961 makes giving, taking and demanding dowry an offence. Dowry-linked cruelty and dowry death are separate criminal offences (now under the Bharatiya Nyaya Sanhita, 2023). Laws change, so confirm details with a lawyer or legal aid centre. In danger, call 112.</p></div></div>
+<h3>How society can reject dowry</h3>
+<ul><li>Refuse to ask, give or negotiate, and say why.</li><li>Keep weddings simple. Do not rank families by spending.</li><li>Back anyone who refuses a demand.</li><li>Judge a match by character and consent, never by money.</li></ul></div></section>
+
+<section class="view" id="myth"><div class="wrap"><h2>Myth vs Fact</h2><p>Is each statement backed by evidence, or an unsupported belief?</p><div id="mythBox"></div></div></section>
+<section class="view" id="quiz"><div class="wrap"><h2>Knowledge quiz</h2><p>Human rights, equality and scientific thinking.</p><div id="quizBox"></div></div></section>
+
+<section class="view" id="believe"><div class="wrap">
+<h2>Believe in yourself</h2>
+<div class="quote" id="daily" style="margin-top:0"></div>
+<h3>Today’s challenges</h3><p>Pick what you can do today. Ticks are saved on this device only.</p><div class="card" id="chal"></div>
+<div class="grid"><div class="card"><h3>Self-respect</h3><p>You do not need approval to be worthy.</p></div><div class="card"><h3>Independent thinking</h3><p>Ask “what is the evidence?” before you agree.</p></div><div class="card"><h3>Deciding under pressure</h3><p>Pause, ask for time, and write down what you actually want.</p></div></div></div></section>
+
+<section class="view" id="pledge"><div class="wrap">
+<h2>Join the movement</h2><p>Make your pledge. Tick what you commit to, then copy it and share it anywhere. Nothing is sent to us, and it stays on your device.</p>
+<div class="card" id="pl"></div>
+<p><button class="btn fill" id="copy" type="button">Copy my pledge</button><span id="copied" role="status"></span></p>
+<textarea id="pt" readonly aria-label="Your pledge text"></textarea>
+<p class="note">Coming next, once a secure backend is ready: accounts, saved scores, anonymous stories with moderator approval, campaigns and an admin dashboard.</p></div></section>
+</main>
+<footer><div class="wrap cols"><div><strong>BEYOND BELIEFS</strong><br>One Humanity. Equal Dignity. One Truth.<br>Educational content, not legal or medical advice.</div>
+<div><a href="#myth">Myth vs Fact</a><a href="#quiz">Quiz</a><a href="#pledge">Join Us</a></div>
+<div><a href="#superstitions">Superstitions</a><a href="#dignity">Human dignity</a><a href="#dowry">Say no to dowry</a></div></div></footer>
+
+<script>
+const T={
+en:{nHome:"Home",nExplore:"Explore",nSup:"Superstitions",nDig:"Human dignity",nDow:"Say no to dowry",nMyth:"Myth vs Fact",nQuiz:"Quiz",nBel:"Believe in Yourself",nJoin:"Join Us",tag:"One Humanity. Equal Dignity. One Truth.",h1:"Think Beyond What Society Tells You.",sub:"Question harmful beliefs. Discover truth. Respect humanity. Believe in yourself.",b1:"Explore & Learn",b2:"Join the Movement",mT:"Our mission",mP:"Help everyone question harmful beliefs with evidence, kindness and respect for every person.",vT:"Our vision",vP:"A society where no one is judged by birth, gender, faith or wealth.",start:"Where to start",quote:"Don’t blindly follow what society tells you. Think, question, understand and choose what is right.",note:""},
+te:{nHome:"హోమ్",nExplore:"అన్వేషించండి",nSup:"మూఢనమ్మకాలు",nDig:"మానవ గౌరవం",nDow:"వరకట్నానికి నో",nMyth:"అపోహ vs వాస్తవం",nQuiz:"క్విజ్",nBel:"మీపై నమ్మకం",nJoin:"చేరండి",tag:"ఒకే మానవత్వం. సమాన గౌరవం. ఒకే నిజం.",h1:"సమాజం చెప్పేదానికి మించి ఆలోచించండి.",sub:"హానికరమైన నమ్మకాలను ప్రశ్నించండి. నిజాన్ని కనుగొనండి. మానవత్వాన్ని గౌరవించండి. మీపై మీరు నమ్మకం ఉంచండి.",b1:"తెలుసుకోండి",b2:"ఉద్యమంలో చేరండి",mT:"మా లక్ష్యం",mP:"ప్రతి ఒక్కరూ ఆధారాలు, దయ, అందరి పట్ల గౌరవంతో హానికరమైన నమ్మకాలను ప్రశ్నించేలా సహాయం చేయడం.",vT:"మా దార్శనికత",vP:"పుట్టుక, లింగం, మతం, సంపద ఆధారంగా ఎవరినీ అంచనా వేయని సమాజం.",start:"ఎక్కడ మొదలుపెట్టాలి",quote:"సమాజం చెప్పింది గుడ్డిగా అనుసరించకండి. ఆలోచించండి, ప్రశ్నించండి, అర్థం చేసుకోండి, సరైనదాన్ని ఎంచుకోండి.",note:"పేజీల విషయం ప్రస్తుతం ఇంగ్లీష్‌లో ఉంది. మెనూలు, హోమ్ పేజీ అనువదించబడ్డాయి."},
+hi:{nHome:"होम",nExplore:"जानें",nSup:"अंधविश्वास",nDig:"मानव गरिमा",nDow:"दहेज को ना",nMyth:"मिथक बनाम तथ्य",nQuiz:"क्विज़",nBel:"खुद पर भरोसा",nJoin:"जुड़ें",tag:"एक मानवता। समान गरिमा। एक सत्य।",h1:"समाज जो कहता है, उससे आगे सोचिए।",sub:"हानिकारक मान्यताओं पर सवाल उठाइए। सच खोजिए। इंसानियत का सम्मान कीजिए। खुद पर भरोसा रखिए।",b1:"सीखें और जानें",b2:"आंदोलन से जुड़ें",mT:"हमारा मिशन",mP:"हर इंसान को सबूत, दया और सबके सम्मान के साथ हानिकारक मान्यताओं पर सवाल उठाने में मदद करना।",vT:"हमारी दृष्टि",vP:"ऐसा समाज जहाँ किसी को जन्म, लिंग, धर्म या धन के आधार पर नहीं आँका जाता।",start:"कहाँ से शुरू करें",quote:"समाज जो कहे, उसे आँख मूँदकर मत मानिए। सोचिए, सवाल कीजिए, समझिए और जो सही है वही चुनिए।",note:"पेज की सामग्री अभी अंग्रेज़ी में है। मेनू और होम पेज अनुवादित हैं।"}};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function setLang(l){if(!T[l])l="en";store.set("bb-lang",l);document.documentElement.lang=l;$("#lang").value=l;
+ $$("[data-i]").forEach(e=>{const v=T[l][e.dataset.i];if(v)e.textContent=v});
+ const n=$("#langnote");n.textContent=T[l].note;n.style.display=l==="en"?"none":"block"}
+$("#lang").onchange=e=>setLang(e.target.value);
+$("#burger").onclick=()=>{const o=$("#nav").classList.toggle("open");$("#burger").setAttribute("aria-expanded",o)};
+function route(){let h=location.hash.slice(1);if(!document.getElementById(h)||!document.getElementById(h).classList.contains("view"))h="home";
+ $$(".view").forEach(v=>v.classList.toggle("on",v.id===h));$$("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+h));
+ $("#nav").classList.remove("open");$("#burger").setAttribute("aria-expanded","false");window.scrollTo(0,0)}
+addEventListener("hashchange",route);
+
+const sup=[
+["Everyday omens","A black cat crossing your path brings bad luck","No study links animals, dates or gestures to luck. Our brains remember misses that follow an omen and forget the many that do not.","Confirmation bias: we notice events that match a belief.","Ask: how would I test this? Count the times nothing happened."],
+["Health","Illness is caused by an evil eye or black magic","Illness has identifiable causes such as germs, injury and genetics. Delay in treatment is a leading danger of ritual cures.","Medical science explains infections, fevers and many mental health conditions, and most are treatable.","Visit a qualified doctor first. Rituals can be added for comfort, never instead of care."],
+["Health","A godman or charm can cure serious disease","No clinical trial supports miracle cures. Recoveries claimed are usually natural, coincidence or never verified.","Treatments are accepted only after controlled trials show they work better than no treatment.","Ask for records and independent verification. Be wary of anyone who asks for money or discourages doctors."],
+["Family","A girl’s birth, or a woman’s arrival, brings bad fortune","A baby’s sex is set by the father’s sperm carrying an X or Y chromosome. Neither parent causes “luck”.","Genetics explains it, and no mother can choose or be blamed for it.","Blame nobody. Value every child equally."]];
+$("#supList").innerHTML=sup.map(s=>`<details><summary>${s[1]} <small>(${s[0]})</small></summary><dl><dt>Common belief</dt><dd>${s[1]}</dd><dt>What evidence says</dt><dd>${s[2]}</dd><dt>Scientific explanation</dt><dd>${s[3]}</dd><dt>How to think rationally</dt><dd>${s[4]}</dd></dl></details>`).join("");
+const dig=[["Caste","Birth in a caste says nothing about ability or worth. Untouchability is abolished by Article 17."],["Gender","Girls, boys and people of every gender deserve equal education, safety and say in decisions."],["Religion","Every person may follow any faith or none. Respect means no one is treated as lesser."],["Money","Poverty is not failure. Everyone deserves dignity in schools, hospitals and offices."],["Social exclusion","Separate seats, wells, kitchens or doors based on identity are exclusion. Notice it and refuse it."],["Equal rights","Equal access to justice, jobs, education and public places is a right, not a favour."]];
+$("#digList").innerHTML=dig.map(d=>`<div class="card"><h3>${d[0]}</h3><p>${d[1]}</p></div>`).join("");
+
+const sh=a=>{a=[...a];for(let j=a.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a};
+function engine(box,pool,key){let i=0,s=0,locked=false;const N=key==="bb-myth"?7:6;
+ const pick=()=>sh(pool).slice(0,N).map(it=>{if(it.o===MF)return it;const ix=sh(it.o.map((_,k)=>k));return{...it,o:ix.map(k=>it.o[k]),a:ix.indexOf(it.a)}});let items=pick();
+ function draw(){if(i>=items.length){const pct=Math.round(100*s/items.length);const best=Math.max(pct,store.get(key,0));store.set(key,best);
+  box.innerHTML=`<div class="card"><h3>You scored ${s} of ${items.length}</h3><p>${pct>=80?"Excellent. Share what you learned.":pct>=50?"Good start. Review the explanations and try again.":"Every question is a chance to learn. Try again."} Best on this device: ${best}%.</p><button class="btn fill" id="again">Play again</button></div>`;
+  $("#again").onclick=()=>{i=0;s=0;items=pick();draw()};return}
+ const it=items[i];locked=false;
+ box.innerHTML=`<div class="stat"><span>Question ${i+1} of ${items.length}</span><span>Score ${s}</span></div><div class="prog"><i style="width:${100*i/items.length}%"></i></div><div class="card"><h3>${it.q}</h3>${it.o.map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join("")}<div id="fb" aria-live="polite"></div></div>`;
+ $$(".opt",box).length;box.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(locked)return;locked=true;const k=+b.dataset.k,ok=k===it.a;if(ok)s++;
+  box.querySelectorAll(".opt").forEach((x,j)=>{x.disabled=true;if(j===it.a)x.classList.add("right");else if(j===k)x.classList.add("wrong")});
+  box.querySelector("#fb").innerHTML=`<div class="why"><strong>${ok?"Correct.":"Not quite."}</strong> ${it.w}<br><small>Reference: ${it.r}</small><br><button class="btn fill" id="nx" style="margin-top:12px">${i+1<items.length?"Next question":"See my score"}</button></div>`;
+  box.querySelector("#nx").onclick=()=>{i++;draw()};box.querySelector("#nx").focus()});}
+ draw()}
+const MF=["Supported by evidence","Unsupported belief"];
+const myth=[
+{q:"Cutting nails at night brings bad luck.",a:1,w:"Nothing links the time of day to luck. The saying likely began when dim light made cutting risky.",r:"General scientific consensus; no studies support it"},
+{q:"Washing hands with soap helps prevent infections.",a:0,w:"Soap lifts and removes germs. Handwashing is one of the most effective, cheap ways to prevent illness.",r:"WHO and CDC hygiene guidance"},
+{q:"A mother’s “luck” decides whether she has a boy or a girl.",a:1,w:"The sperm carries an X or Y chromosome and decides the baby’s sex. It is chance, not fortune or blame.",r:"Basic human genetics textbooks"},
+{q:"Vaccines have saved millions of lives.",a:0,w:"Vaccines prevent many deadly diseases. WHO estimates millions of lives saved every year.",r:"World Health Organization immunization data"},
+{q:"A person’s caste decides how intelligent or capable they are.",a:1,w:"Ability varies between individuals everywhere. No biological link to caste exists, and opportunity explains most gaps.",r:"Genetics and social science research; Article 15, Constitution of India"},
+{q:"A solar eclipse can harm an unborn baby.",a:1,w:"An eclipse is a shadow. The real risk is looking at the sun without eye protection, which affects everyone equally.",r:"NASA eclipse safety guidance"},
+{q:"Sharing food or water with people of another community spreads “impurity” or disease.",a:1,w:"Infections spread by germs, not by identity. Washing and clean water protect everyone equally.",r:"WHO hygiene guidance; Article 17, Constitution of India"},
+{q:"In India, both giving and taking dowry is prohibited by law.",a:0,w:"The Dowry Prohibition Act, 1961 penalises giving, taking and demanding dowry. Confirm current details with a lawyer.",r:"Dowry Prohibition Act, 1961"},
+{q:"Pain relief or a cure must be proved by trials, not just testimonies.",a:0,w:"Testimonies can be mistaken, chance or paid. Controlled trials compare treatment against no treatment.",r:"Standard clinical research method"},
+{q:"A lemon-and-chilli charm protects a shop from bad luck.",a:1,w:"No evidence shows charms change business outcomes. Sales depend on service, location and demand.",r:"No studies support it"},
+{q:"Regular exercise and enough sleep improve health.",a:0,w:"Both lower the risk of many diseases and help mood and memory.",r:"WHO physical activity guidelines"},
+{q:"Menstruating women are impure and spread contamination.",a:1,w:"Menstruation is a normal biological process. It is not contagious and carries no impurity.",r:"WHO menstrual health guidance"},
+{q:"Girls and boys have the same ability to learn maths and science.",a:0,w:"Research finds no innate gap. Differences follow opportunity and expectations.",r:"UNESCO and OECD education research"},
+{q:"Tying a thread or wearing a ring can cure a disease.",a:1,w:"No trial shows this. Treatment works only when its cause is addressed, so see a doctor.",r:"Standard clinical research method"},
+{q:"Clean drinking water prevents many diseases.",a:0,w:"Safe water stops diseases such as cholera, typhoid and diarrhoea.",r:"World Health Organization"}].map(m=>({...m,o:MF}));
+const quiz=[
+{q:"In which year was the Universal Declaration of Human Rights adopted?",o:["1948","1965","1991"],a:0,w:"The UN General Assembly adopted it in 1948 as a shared standard of rights for everyone.",r:"United Nations"},
+{q:"Which Article of the Indian Constitution abolishes untouchability?",o:["Article 14","Article 17","Article 21"],a:1,w:"Article 17 abolishes untouchability and forbids its practice in any form.",r:"Constitution of India"},
+{q:"Article 15 bars discrimination on which grounds?",o:["Only religion","Religion, race, caste, sex or place of birth","Only caste"],a:1,w:"Article 15 lists religion, race, caste, sex and place of birth.",r:"Constitution of India"},
+{q:"What makes a claim scientific?",o:["Many people believe it","It is old","It can be tested with evidence"],a:2,w:"Scientific claims must be testable and open to being proved wrong.",r:"Philosophy of science basics"},
+{q:"Which law prohibits dowry in India?",o:["Dowry Prohibition Act, 1961","Right to Information Act","Companies Act"],a:0,w:"The Dowry Prohibition Act, 1961 is the main law against giving and taking dowry.",r:"Government of India"},
+{q:"Which is the best response when you hear a surprising claim?",o:["Share it quickly","Ask for evidence and sources","Ignore it always"],a:1,w:"Asking for evidence keeps your mind open without being fooled.",r:"Critical thinking practice"},
+{q:"Which Article guarantees equality before the law?",o:["Article 14","Article 19","Article 32"],a:0,w:"Article 14 guarantees equality before the law and equal protection of the laws.",r:"Constitution of India"},
+{q:"What is confirmation bias?",o:["Noticing only evidence that fits what we already believe","Confirming a booking","Trusting every expert"],a:0,w:"We remember hits and forget misses, which makes superstitions feel true.",r:"Psychology research"},
+{q:"The Universal Declaration of Human Rights says all human beings are born…",o:["Free and equal in dignity and rights","Different in rank","Equal only in law"],a:0,w:"Article 1 of the Declaration states this in those words.",r:"United Nations"},
+{q:"Which is stronger evidence?",o:["A single story","A controlled study repeated by others","A popular rumour"],a:1,w:"Repeated, controlled studies reduce chance and bias.",r:"Scientific method"},
+{q:"Which is a harmful superstition?",o:["Delaying a doctor for a ritual cure","Singing at festivals","Celebrating a harvest"],a:0,w:"Delay can turn a treatable illness into a dangerous one.",r:"Public health guidance"},
+{q:"Equal opportunity means…",o:["Same chances to learn and work, whatever one’s identity","Same results for everyone","Chances only for the majority"],a:0,w:"It means removing barriers so ability, not background, decides.",r:"Constitution of India, Articles 15 and 16"}];
+engine($("#mythBox"),myth,"bb-myth");engine($("#quizBox"),quiz,"bb-quiz");
+
+const msgs=["You do not need permission to be yourself.","A question is not disrespect. It is how we learn.","Your worth is not set by anyone’s opinion.","Choosing calmly under pressure is strength.","Evidence first. Then decide.","Kindness and firmness can live together.","Small brave choices change big things."];
+$("#daily").textContent=msgs[Math.floor(Date.now()/864e5)%msgs.length];
+const chs=["Ask “what is the evidence?” about one belief today","Say a kind word to someone different from you","Make one small decision without seeking approval","Learn one new fact and tell someone"];
+const done=store.get("bb-chal-"+new Date().toDateString(),[]);
+$("#chal").innerHTML=chs.map((c,k)=>`<label class="chk"><input type="checkbox" data-k="${k}" ${done.includes(k)?"checked":""}><span>${c}</span></label>`).join("");
+$("#chal").onchange=()=>store.set("bb-chal-"+new Date().toDateString(),$$("#chal input:checked").map(x=>+x.dataset.k));
+
+const pl=["I will question harmful beliefs with evidence, respectfully.","I will treat every person with equal dignity, whatever their caste, gender, faith or wealth.","I will not give, take or demand dowry.","I will stand up when someone is excluded or mocked.","I will think for myself and choose what is right."];
+const sel=store.get("bb-pledge",[0,1,2,3,4]);
+$("#pl").innerHTML=pl.map((p,k)=>`<label class="chk"><input type="checkbox" data-k="${k}" ${sel.includes(k)?"checked":""}><span>${p}</span></label>`).join("");
+function ptext(){const c=$$("#pl input:checked").map(x=>pl[+x.dataset.k]);store.set("bb-pledge",$$("#pl input:checked").map(x=>+x.dataset.k));
+ $("#pt").value=c.length?"My pledge with BEYOND BELIEFS (One Humanity. Equal Dignity. One Truth.):\n\n"+c.map(x=>"• "+x).join("\n"):"Tick at least one commitment."}
+$("#pl").onchange=ptext;ptext();
+$("#copy").onclick=async()=>{const t=$("#pt").value,m=$("#copied");try{await navigator.clipboard.writeText(t);m.textContent=" Copied."}catch(e){$("#pt").select();m.textContent=" Select the text above and copy it."}};
+
+setLang(store.get("bb-lang","en"));route();
+</script>
+</body>
+</html>
